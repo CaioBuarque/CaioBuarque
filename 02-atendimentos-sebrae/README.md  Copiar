@@ -1,0 +1,22 @@
+# Análise de Atendimentos do Sebrae
+
+## Objetivo
+Desenvolver um painel interativo para analisar os atendimentos realizados pelo Sebrae, identificando padrões e tendências.
+
+## Ferramentas previstas
+- Power BI
+- Power Query
+- DAX
+
+## Análises planejadas
+- Volume total de atendimentos
+- Evolução mensal
+- Distribuição geográfica
+- Perfil dos clientes atendidos
+- Comparação entre períodos
+
+## Fonte de dados
+Observatório Sebrae — dados públicos.
+
+## Status
+Projeto em desenvolvimento.
